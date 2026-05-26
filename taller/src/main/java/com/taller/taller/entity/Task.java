@@ -1,7 +1,7 @@
 package com.taller.taller.entity;
 
-import jakarta.persistence.*;
-import lombok.Data;
+import jakarta.persistence.*;   // Anotaciones de JPA para definir la entidad y su mapeo a la base de datos
+import lombok.Data;             // Crea getters y setters, constructores, toString, etc. (Lombok)
 
 @Entity
 @Table(name = "Tasks")
